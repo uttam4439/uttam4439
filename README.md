@@ -1,151 +1,93 @@
-<h1 align="center">UTTAM KUMAR</h1>
+<div align="center">
 
-<p align="center">
-  <b>I BUILD APPS THAT CREATE IMPACT</b>
-</p>
-
-<p align="center">
-  Aspiring Software Developer skilled in iOS, Backend, and Data-driven systems.<br>
-  Focused on building scalable applications, clean architectures, and impactful solutions.
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/uttam-kumar-y1301">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Uttam+Kumar+%F0%9F%91%8B;iOS+%26+Full-Stack+Developer;SwiftUI+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Java;Building+Scalable+Apps+%26+Clean+Systems" alt="Typing SVG" />
   </a>
-  <a href="mailto:rajuttam4439@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail"/>
-  </a>
-</p>
+
+  <p>
+    <strong>Software Developer crafting native iOS apps, full-stack web platforms, and data-driven backends.</strong>
+  </p>
+
+  <p>
+    <a href="https://linkedin.com/in/uttam-kumar-y1301">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:rajuttam4439@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/uttam4439/UttamKumar.com">
+      <img src="https://img.shields.io/badge/Opportunity_Finder-181717?style=for-the-badge&logo=github&logoColor=white" alt="Opportunity Finder" />
+    </a>
+  </p>
+
+</div>
 
 ---
 
-## 🧠 Core Strengths
+### `whoami`
 
-| Problem Solving | Scalable Systems | Data Thinking | Growth Mindset |
-|---|---|---|---|
-| Break complex problems into simple solutions | Build reliable backend & mobile systems | Work with real-world datasets & analytics | Continuously improving with consistency |
-
----
-
-## 🚀 Featured Projects
-
-### 🧘 [Anumodya — Mental Wellness App](https://uttam4439.github.io/Anumodya.com/)
-
-- Mindfulness + Spiritual consistency app
-- Personally planned practice creation
-- Guided practices curated with Indian culture
-- Mantra Jaap for deep relaxation
-- Apple Sign-In
-
-**Stack:** SwiftUI • Supabase
+```yaml
+name: Uttam Kumar
+role: iOS & Full-Stack Developer
+experience: Former iOS Developer Intern @ Infosys
+currently_building:
+  - Anumodya (iOS Mindfulness App — SwiftUI + Supabase)
+  - Opportunity Finder (Career Discovery Platform — React + TypeScript)
+focus: Clean Architecture • Smooth UX • Scalable Backend & Data Systems
+location: India
+```
 
 ---
 
-### 📊 Aadhaar Predictive Analytics System
+### ⚙️ Tech Stack
 
-- Built ML-based clustering on 10M+ records
-- Improved forecasting accuracy by 30–35%
-- Enabled data-driven governance insights
-- Performed factor testing using real-world data
-
-**Stack:** Python • Pandas • SQL • Machine Learning
-
----
-
-### 📄 PAN Data Validation System
-
-- Cleaned and validated 10,000+ PAN records
-- Achieved 99% validation accuracy
-- Handled duplicate records
-- Performed missing-value and format validation
-
-**Stack:** Python • Pandas • SQL
+| Domain | Technologies |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=swift,java,ts,js,py" alt="Languages" /> |
+| **Mobile & Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind,vite,html,css" alt="Frontend" /> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=spring,hibernate,supabase,postgres,mysql" alt="Backend" /> |
+| **Tools & DevOps** | <img src="https://skillicons.dev/icons?i=git,github,githubactions,maven,postman,vscode" alt="Tools" /> |
 
 ---
 
-## 💼 Experience
+### 🚀 Featured Projects
 
-### iOS Developer Intern — Infosys
-
-**Mar 2025 – Apr 2025**
-
-- Built Fleet Management iOS application using SwiftUI and Supabase
-- Integrated analytics and performance tracking
-- Worked in Agile development using Jira
-- Participated in sprint planning and weekly deliveries
-- Implemented data logging for performance insights
-
----
-
-## ⚙️ Tech Stack
-
-<p align="center">
-
-<a href="https://www.oracle.com/java/">
-<img src="https://skillicons.dev/icons?i=java" />
-</a>
-
-<a href="https://developer.apple.com/swift/">
-<img src="https://skillicons.dev/icons?i=swift" />
-</a>
-
-<a href="https://spring.io/">
-<img src="https://skillicons.dev/icons?i=spring" />
-</a>
-
-<a href="https://hibernate.org/">
-<img src="https://skillicons.dev/icons?i=hibernate" />
-</a>
-
-<a href="https://www.mysql.com/">
-<img src="https://skillicons.dev/icons?i=mysql" />
-</a>
-
-<a href="https://www.postgresql.org/">
-<img src="https://skillicons.dev/icons?i=postgres" />
-</a>
-
-<a href="https://maven.apache.org/">
-<img src="https://skillicons.dev/icons?i=maven" />
-</a>
-
-<a href="https://www.postman.com/">
-<img src="https://skillicons.dev/icons?i=postman" />
-</a>
-
-</p>
+| Project | Description | Tech Stack |
+|---|---|---|
+| **[Opportunity Finder](https://github.com/uttam4439/UttamKumar.com)** | Curated career discovery platform connecting students & graduates directly to official company career pages with 19+ categories and zero middlemen. | `React 19` `TypeScript` `Tailwind CSS` `Supabase` |
+| **[Anumodya](https://uttam4439.github.io/Anumodya.com/)** | Mindfulness and spiritual consistency iOS app featuring guided practices, Mantra Jaap, personalized tracking, and Apple Sign-In. | `SwiftUI` `AVFoundation` `Supabase` |
+| **[Aadhaar Predictive Analytics](https://github.com/uttam4439/UIDAI_National_H_Project_6705)** | ML-based clustering and anomaly detection on 10M+ records, improving forecasting accuracy by 30–35% for data-driven governance insights. | `Python` `Pandas` `SQL` `Scikit-Learn` |
+| **[Glasscast](https://github.com/uttam4439/Glasscast)** | Minimal, native iOS weather application focused on clean typography and fluid UI. | `Swift` `SwiftUI` |
+| **[FinanceHelper](https://github.com/uttam4439/FinanceHelper)** | Personalized iOS application for personal finance tracking and expense management. | `Swift` `iOS` |
+| **[PAN Data Validation](https://github.com/uttam4439/PAN_No._Data_Cleaning_Python)** | Automated data cleaning, deduplication, and format validation pipeline across 10,000+ PAN records with 99% accuracy. | `Python` `Pandas` `SQL` |
 
 ---
 
-## 🐍 Contribution Activity
+### 💼 Experience
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/uttam4439/uttam4439/output/github-contribution-grid-snake.svg" />
-</p>
-
----
-
-## 🧠 What I'm Learning
-
-- AI-powered applications
-- Backend architecture & system design
-- Advanced SQL & data modeling
-- Scalable mobile + backend integration
-- Cloud technologies
-- Generative AI & Agentic AI
+**iOS Developer Intern — Infosys** *(Mar 2025 – Apr 2025)*
+- Built a **Fleet Management iOS application** using **SwiftUI** and **Supabase**
+- Implemented performance tracking, analytics, and structured data logging
+- Collaborated in **Agile** sprints using **Jira** with weekly feature deliveries
 
 ---
 
-## 💬 Philosophy
+### 📊 GitHub Analytics
 
-<p align="center">
-  <b>I don't build random projects.</b><br>
-  I build solutions that solve real problems and scale.
-</p>
+<div align="center">
+  <img src="https://github-readme-streak-stats.demolab.com/?user=uttam4439&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <br /><br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uttam4439&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+</div>
 
 ---
 
-<p align="center">
-  <b>Consistent. Focused. Building.</b>
-</p>
+### 🧠 Currently Exploring
+
+- **Generative & Agentic AI** workflows and developer tooling
+- **System Design** & scalable mobile-to-cloud architectures
+- **Advanced SQL**, data modeling, and analytics pipelines
+
+<div align="center">
+  <sub>Consistent • Focused • Building</sub>
+</div>
