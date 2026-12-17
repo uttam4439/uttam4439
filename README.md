@@ -72,12 +72,12 @@ location: India
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub Snapshot
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=uttam4439&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-  <br /><br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=uttam4439&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://img.shields.io/github/followers/uttam4439?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub Followers" />
+  <img src="https://img.shields.io/badge/Repositories-18-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Primary_Stack-SwiftUI_%E2%80%A2_React_%E2%80%A2_Java-2EA043?style=for-the-badge" alt="Primary Stack" />
 </div>
 
 ---
