@@ -52,6 +52,16 @@ location: India
 
 ### 🚀 Featured Projects
 
+<div align="center">
+  <a href="https://github.com/uttam4439/UttamKumar.com">
+    <img src="./assets/opportunity-finder-showcase.jpg" alt="Opportunity Finder Showcase" width="85%" />
+  </a>
+  <br />
+  <sub><b>Opportunity Finder</b> — Curated career discovery platform connecting candidates directly to official company career pages</sub>
+</div>
+
+<br />
+
 | Project | Description | Tech Stack |
 |---|---|---|
 | **[Opportunity Finder](https://github.com/uttam4439/UttamKumar.com)** | Curated career discovery platform connecting students & graduates directly to official company career pages with 19+ categories and zero middlemen. | `React 19` `TypeScript` `Tailwind CSS` `Supabase` |
